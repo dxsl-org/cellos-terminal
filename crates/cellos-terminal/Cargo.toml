@@ -1,0 +1,21 @@
+[package]
+name = "cellos-terminal"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+documentation = "https://docs.rs/cellos-terminal"
+readme = "README.md"
+description = "Pure Safe-Rust no_std terminal surface renderer and Lipos TerminalView widget built on cellos-vt"
+keywords = ["terminal", "gui", "lipos", "renderer", "no-std"]
+categories = ["no-std", "gui", "rendering"]
+
+[package.metadata.docs.rs]
+all-features = true
+
+[dependencies]
+cellos-vt = { path = "../cellos-vt", version = "0.1.0" }
+lipos = { version = "0.5.1", default-features = false }
+lipos-raster = { version = "0.5.1", default-features = false }
+lipos-text = { version = "0.5.1", default-features = false }

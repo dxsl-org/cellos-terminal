@@ -1,0 +1,21 @@
+[package]
+name = "cellos-vt"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+documentation = "https://docs.rs/cellos-vt"
+readme = "README.md"
+description = "Pure Safe-Rust no_std VT100/ANSI terminal emulator core (cellos-vt1 parser, scrollback grid, and mouse selection)"
+keywords = ["terminal", "vt100", "ansi", "emulator", "no-std"]
+categories = ["no-std", "parser-implementations", "command-line-interface"]
+
+[package.metadata.docs.rs]
+all-features = true
+
+[dependencies]
+unicode-width = { version = "0.2", default-features = false }
+
+[dev-dependencies]
+ratatui-core = { version = "0.1", default-features = false }
