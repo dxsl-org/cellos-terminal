@@ -94,7 +94,6 @@ impl ByteSink {
     }
 
     /// True when no sequence or UTF-8 scalar is pending.
-    #[cfg(test)]
     pub fn is_ground(&self) -> bool {
         self.state == State::Ground
     }
